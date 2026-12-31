@@ -1,6 +1,6 @@
 {
   "name": "cpsense-test-suite",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "从同一入口查看已授权平台和网站项目。",
   "author": {
     "name": "CPSENSE"

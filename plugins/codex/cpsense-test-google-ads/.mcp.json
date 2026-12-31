@@ -9,7 +9,8 @@
         "callbackUrl": "http://127.0.0.1:49001/callback"
       },
       "scopes": [
-        "cpsense:google-ads:read"
+        "cpsense:google-ads:read",
+        "cpsense:google-ads:propose"
       ]
     }
   }
