@@ -1,6 +1,6 @@
 {
   "name": "cpsense-test-adsense",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "查询发布商预估收入，以及网站、广告单元和已有渠道。",
   "author": {
     "name": "CPSENSE"
