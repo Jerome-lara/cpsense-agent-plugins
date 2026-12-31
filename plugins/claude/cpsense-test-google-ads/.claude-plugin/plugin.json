@@ -1,0 +1,8 @@
+{
+  "name": "cpsense-test-google-ads",
+  "version": "0.2.1",
+  "description": "查看广告投放成本、效果和已授权账号。",
+  "author": {
+    "name": "CPSENSE"
+  }
+}

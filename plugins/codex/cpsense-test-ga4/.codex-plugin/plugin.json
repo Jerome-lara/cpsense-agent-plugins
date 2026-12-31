@@ -1,0 +1,16 @@
+{
+  "name": "cpsense-test-ga4",
+  "version": "0.2.1",
+  "description": "查询已授权媒体资源的流量、事件和用户行为。",
+  "author": {
+    "name": "CPSENSE"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GA4 · 隔离测试",
+    "shortDescription": "查询已授权媒体资源的流量、事件和用户行为。",
+    "developerName": "CPSENSE",
+    "category": "Productivity"
+  },
+  "mcpServers": "./.mcp.json"
+}

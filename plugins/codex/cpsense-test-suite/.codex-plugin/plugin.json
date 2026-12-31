@@ -1,0 +1,16 @@
+{
+  "name": "cpsense-test-suite",
+  "version": "0.2.1",
+  "description": "从同一入口查看已授权平台和网站项目。",
+  "author": {
+    "name": "CPSENSE"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CPSENSE 综合版 · 隔离测试",
+    "shortDescription": "从同一入口查看已授权平台和网站项目。",
+    "developerName": "CPSENSE",
+    "category": "Productivity"
+  },
+  "mcpServers": "./.mcp.json"
+}

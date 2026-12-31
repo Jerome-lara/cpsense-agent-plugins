@@ -1,0 +1,33 @@
+{
+  "name": "cpsense-test-marketplace",
+  "plugins": [
+    {
+      "name": "cpsense-test-suite",
+      "source": "./plugins/claude/cpsense-test-suite",
+      "description": "从同一入口查看已授权平台和网站项目。"
+    },
+    {
+      "name": "cpsense-test-google-ads",
+      "source": "./plugins/claude/cpsense-test-google-ads",
+      "description": "查看广告投放成本、效果和已授权账号。"
+    },
+    {
+      "name": "cpsense-test-adsense",
+      "source": "./plugins/claude/cpsense-test-adsense",
+      "description": "查询发布商预估收入，以及网站、广告单元和已有渠道。"
+    },
+    {
+      "name": "cpsense-test-ad-manager",
+      "source": "./plugins/claude/cpsense-test-ad-manager",
+      "description": "查看已保存的互动报表和广告变现数据。"
+    },
+    {
+      "name": "cpsense-test-ga4",
+      "source": "./plugins/claude/cpsense-test-ga4",
+      "description": "查询已授权媒体资源的流量、事件和用户行为。"
+    }
+  ],
+  "owner": {
+    "name": "CPSENSE"
+  }
+}
