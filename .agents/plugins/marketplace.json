@@ -1,0 +1,68 @@
+{
+  "name": "cpsense-test-marketplace",
+  "plugins": [
+    {
+      "name": "cpsense-test-suite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-test-suite"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-test-google-ads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-test-google-ads"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-test-adsense",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-test-adsense"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-test-ad-manager",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-test-ad-manager"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-test-ga4",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-test-ga4"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ],
+  "interface": {
+    "displayName": "CPSENSE 插件目录 · 隔离测试"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cpsense-test-ad-manager": {
+      "type": "http",
+      "url": "https://test-ads-mcp.cpsense.com/mcp/admanager",
+      "oauth": {
+        "clientId": "cpsense-claude-code-test",
+        "callbackPort": 49002,
+        "scopes": "cpsense:admanager:read"
+      }
+    }
+  }
+}

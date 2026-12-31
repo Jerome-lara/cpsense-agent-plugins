@@ -1,0 +1,8 @@
+{
+  "name": "cpsense-test-ad-manager",
+  "version": "0.2.1",
+  "description": "查看已保存的互动报表和广告变现数据。",
+  "author": {
+    "name": "CPSENSE"
+  }
+}

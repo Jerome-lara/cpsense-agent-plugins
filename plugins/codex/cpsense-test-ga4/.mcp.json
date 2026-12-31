@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cpsense-test-ga4": {
+      "type": "http",
+      "url": "https://test-ads-mcp.cpsense.com/mcp/analytics",
+      "oauth": {
+        "clientId": "cpsense-desktop-test",
+        "callbackPort": 49001,
+        "callbackUrl": "http://127.0.0.1:49001/callback"
+      },
+      "scopes": [
+        "cpsense:analytics:read"
+      ]
+    }
+  }
+}
