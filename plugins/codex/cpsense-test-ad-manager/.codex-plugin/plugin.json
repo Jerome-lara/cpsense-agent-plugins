@@ -1,16 +1,29 @@
 {
   "name": "cpsense-test-ad-manager",
-  "version": "0.2.3",
-  "description": "查看已保存的互动报表和广告变现数据。",
+  "version": "0.2.5",
+  "description": "在已授权网络中查找、运行和续读互动报表。可按日期查看 AdX 收入和展示，匹配不到已有报表时允许自动创建隐藏报表。可提案资源的报表管理由工作台人工审批。 Find, run, and continue interactive reports in authorized Ad Manager networks. Query AdX revenue and impressions by date, with automatic creation of a hidden report when no match exists. Report management proposals require workspace review.",
   "author": {
     "name": "CPSENSE"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "Ad Manager（AdX） · 隔离测试",
-    "shortDescription": "查看已保存的互动报表和广告变现数据。",
+    "shortDescription": "AdX 报表 / AdX reporting",
     "developerName": "CPSENSE",
-    "category": "Productivity"
+    "category": "Productivity",
+    "longDescription": "在已授权网络中查找、运行和续读互动报表。可按日期查看 AdX 收入和展示，匹配不到已有报表时允许自动创建隐藏报表。可提案资源的报表管理由工作台人工审批。\n\nFind, run, and continue interactive reports in authorized Ad Manager networks. Query AdX revenue and impressions by date, with automatic creation of a hidden report when no match exists. Report management proposals require workspace review.",
+    "defaultPrompt": [
+      "列出 Ad Manager 保存的互动报表，标出收入和展示字段。 / List saved Ad Manager reports. Flag revenue and impression coverage.",
+      "确认网络后用 get_adx_report 查上周每日收入。无匹配时允许自动创建隐藏报表。 / Use get_adx_report for daily revenue. Allow a hidden report if none matches.",
+      "按上次的 Ad Manager 请求号续读报表，避免重复运行。 / Continue the Ad Manager report by request ID. Avoid a duplicate run."
+    ],
+    "websiteURL": "https://ads-mcp.cpsense.com/",
+    "supportURL": "https://ads-mcp.cpsense.com/#contact-title",
+    "privacyPolicyURL": "https://ads-mcp.cpsense.com/privacy.html",
+    "termsOfServiceURL": "https://ads-mcp.cpsense.com/terms.html",
+    "logo": "./assets/cpsense.svg",
+    "composerIcon": "./assets/cpsense.svg",
+    "brandColor": "#12634F"
   },
   "mcpServers": "./.mcp.json"
 }

@@ -1,16 +1,29 @@
 {
   "name": "cpsense-test-suite",
-  "version": "0.2.3",
-  "description": "从同一入口查看已授权平台和网站项目。",
+  "version": "0.2.5",
+  "description": "用同一个已授权工作区查看 Google Ads 投放、GA4 流量、AdSense 与 Ad Manager（AdX）变现。对照已绑定网站的花费与预估收入，分别展示平台口径、币种、时区和数据缺口。Google Ads 可按账号权限预览并提交提案。 Review Google Ads delivery, GA4 traffic, and AdSense and Ad Manager (AdX) monetization in one authorized workspace. Compare spend and estimated revenue for a linked site while preserving metric definitions, currency, time zone, and data gaps. Preview and propose Google Ads changes where your account permissions allow.",
   "author": {
     "name": "CPSENSE"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "CPSENSE 综合版 · 隔离测试",
-    "shortDescription": "从同一入口查看已授权平台和网站项目。",
+    "shortDescription": "跨平台报表 / Cross-platform data",
     "developerName": "CPSENSE",
-    "category": "Productivity"
+    "category": "Productivity",
+    "longDescription": "用同一个已授权工作区查看 Google Ads 投放、GA4 流量、AdSense 与 Ad Manager（AdX）变现。对照已绑定网站的花费与预估收入，分别展示平台口径、币种、时区和数据缺口。Google Ads 可按账号权限预览并提交提案。\n\nReview Google Ads delivery, GA4 traffic, and AdSense and Ad Manager (AdX) monetization in one authorized workspace. Compare spend and estimated revenue for a linked site while preserving metric definitions, currency, time zone, and data gaps. Preview and propose Google Ads changes where your account permissions allow.",
+    "defaultPrompt": [
+      "让我选择网站，分列上周花费与预估收入，标注币种、时区和缺项。 / Compare last week’s site spend and estimated revenue. Flag gaps and mismatches.",
+      "比较最近两周的 Ads 点击和 GA4 会话，不把点击当成会话。 / Compare two weeks of Ads clicks and GA4 sessions. Keep the metrics distinct.",
+      "列出网站项目可查数据源，标出需要补授权或关联的来源。 / List site data sources. Flag missing permissions and links."
+    ],
+    "websiteURL": "https://ads-mcp.cpsense.com/",
+    "supportURL": "https://ads-mcp.cpsense.com/#contact-title",
+    "privacyPolicyURL": "https://ads-mcp.cpsense.com/privacy.html",
+    "termsOfServiceURL": "https://ads-mcp.cpsense.com/terms.html",
+    "logo": "./assets/cpsense.svg",
+    "composerIcon": "./assets/cpsense.svg",
+    "brandColor": "#12634F"
   },
   "mcpServers": "./.mcp.json"
 }

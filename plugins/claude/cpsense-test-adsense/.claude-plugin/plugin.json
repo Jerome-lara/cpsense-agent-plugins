@@ -1,8 +1,14 @@
 {
   "name": "cpsense-test-adsense",
-  "version": "0.2.3",
-  "description": "查询发布商预估收入，以及网站、广告单元和已有渠道。",
+  "version": "0.2.5",
+  "description": "查询已授权发布商的网站、广告单元、展示和预估收入。比较已有自定义渠道时保留币种和数据缺口，并标注可能重叠的收入。支持在有提案权的资源上预览渠道变更，由工作台人工审批。 Review sites, ad units, impressions, and estimated revenue for authorized publishers. Compare existing custom channels with currency, data gaps, and overlap visible. Where permitted, preview channel changes for human review in the workspace.",
   "author": {
     "name": "CPSENSE"
-  }
+  },
+  "homepage": "https://ads-mcp.cpsense.com/",
+  "icon": "./assets/cpsense.svg",
+  "documentationUrl": "https://ads-mcp.cpsense.com/#faq-title",
+  "supportUrl": "https://ads-mcp.cpsense.com/#contact-title",
+  "privacyPolicyUrl": "https://ads-mcp.cpsense.com/privacy.html",
+  "termsOfServiceUrl": "https://ads-mcp.cpsense.com/terms.html"
 }

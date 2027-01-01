@@ -1,8 +1,14 @@
 {
   "name": "cpsense-test-suite",
-  "version": "0.2.3",
-  "description": "从同一入口查看已授权平台和网站项目。",
+  "version": "0.2.5",
+  "description": "用同一个已授权工作区查看 Google Ads 投放、GA4 流量、AdSense 与 Ad Manager（AdX）变现。对照已绑定网站的花费与预估收入，分别展示平台口径、币种、时区和数据缺口。Google Ads 可按账号权限预览并提交提案。 Review Google Ads delivery, GA4 traffic, and AdSense and Ad Manager (AdX) monetization in one authorized workspace. Compare spend and estimated revenue for a linked site while preserving metric definitions, currency, time zone, and data gaps. Preview and propose Google Ads changes where your account permissions allow.",
   "author": {
     "name": "CPSENSE"
-  }
+  },
+  "homepage": "https://ads-mcp.cpsense.com/",
+  "icon": "./assets/cpsense.svg",
+  "documentationUrl": "https://ads-mcp.cpsense.com/#faq-title",
+  "supportUrl": "https://ads-mcp.cpsense.com/#contact-title",
+  "privacyPolicyUrl": "https://ads-mcp.cpsense.com/privacy.html",
+  "termsOfServiceUrl": "https://ads-mcp.cpsense.com/terms.html"
 }

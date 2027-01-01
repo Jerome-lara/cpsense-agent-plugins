@@ -1,8 +1,14 @@
 {
   "name": "cpsense-test-ad-manager",
-  "version": "0.2.3",
-  "description": "查看已保存的互动报表和广告变现数据。",
+  "version": "0.2.5",
+  "description": "在已授权网络中查找、运行和续读互动报表。可按日期查看 AdX 收入和展示，匹配不到已有报表时允许自动创建隐藏报表。可提案资源的报表管理由工作台人工审批。 Find, run, and continue interactive reports in authorized Ad Manager networks. Query AdX revenue and impressions by date, with automatic creation of a hidden report when no match exists. Report management proposals require workspace review.",
   "author": {
     "name": "CPSENSE"
-  }
+  },
+  "homepage": "https://ads-mcp.cpsense.com/",
+  "icon": "./assets/cpsense.svg",
+  "documentationUrl": "https://ads-mcp.cpsense.com/#faq-title",
+  "supportUrl": "https://ads-mcp.cpsense.com/#contact-title",
+  "privacyPolicyUrl": "https://ads-mcp.cpsense.com/privacy.html",
+  "termsOfServiceUrl": "https://ads-mcp.cpsense.com/terms.html"
 }
