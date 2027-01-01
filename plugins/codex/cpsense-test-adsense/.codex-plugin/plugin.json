@@ -1,16 +1,29 @@
 {
   "name": "cpsense-test-adsense",
-  "version": "0.2.3",
-  "description": "查询发布商预估收入，以及网站、广告单元和已有渠道。",
+  "version": "0.2.5",
+  "description": "查询已授权发布商的网站、广告单元、展示和预估收入。比较已有自定义渠道时保留币种和数据缺口，并标注可能重叠的收入。支持在有提案权的资源上预览渠道变更，由工作台人工审批。 Review sites, ad units, impressions, and estimated revenue for authorized publishers. Compare existing custom channels with currency, data gaps, and overlap visible. Where permitted, preview channel changes for human review in the workspace.",
   "author": {
     "name": "CPSENSE"
   },
   "skills": "./skills/",
   "interface": {
     "displayName": "AdSense · 隔离测试",
-    "shortDescription": "查询发布商预估收入，以及网站、广告单元和已有渠道。",
+    "shortDescription": "预估变现收入 / AdSense revenue",
     "developerName": "CPSENSE",
-    "category": "Productivity"
+    "category": "Productivity",
+    "longDescription": "查询已授权发布商的网站、广告单元、展示和预估收入。比较已有自定义渠道时保留币种和数据缺口，并标注可能重叠的收入。支持在有提案权的资源上预览渠道变更，由工作台人工审批。\n\nReview sites, ad units, impressions, and estimated revenue for authorized publishers. Compare existing custom channels with currency, data gaps, and overlap visible. Where permitted, preview channel changes for human review in the workspace.",
+    "defaultPrompt": [
+      "对比两周各网站的 AdSense 预估收入，标出缺数和原币。 / Compare two weeks of estimated AdSense site revenue. Flag currency and gaps.",
+      "查看上周 AdSense 展示量，列出收入最高的五个广告单元。 / Show last week’s AdSense impressions and the top five ad units by revenue.",
+      "对比上周 AdSense 自定义渠道的预估收入，标出重叠。 / Compare last week’s AdSense custom-channel revenue estimates. Flag overlap."
+    ],
+    "websiteURL": "https://ads-mcp.cpsense.com/",
+    "supportURL": "https://ads-mcp.cpsense.com/#contact-title",
+    "privacyPolicyURL": "https://ads-mcp.cpsense.com/privacy.html",
+    "termsOfServiceURL": "https://ads-mcp.cpsense.com/terms.html",
+    "logo": "./assets/cpsense.svg",
+    "composerIcon": "./assets/cpsense.svg",
+    "brandColor": "#12634F"
   },
   "mcpServers": "./.mcp.json"
 }
