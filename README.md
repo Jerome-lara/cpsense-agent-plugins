@@ -2,7 +2,7 @@
 
 CPSENSE 的官方插件目录，面向 Codex 与 Claude Code 用户。你可以通过自然语言查看广告投放、网站流量和变现表现。
 
-**测试版 0.2.5** · `develop` 分支。需要已开放的 [CPSENSE 测试工作区](https://test-ads-mcp.cpsense.com/console/) 和获分配的资源。`main` 保留给正式版，尚未开放安装。两个环境的市场、插件和授权分别管理。
+**测试版 0.2.5** · `develop` 分支。需要已开放的 [CPSENSE 测试工作区](https://test-ads-mcp.cpsense.com/console/) 和获分配的资源。正式版请查看 [main](https://github.com/Jerome-lara/cpsense-agent-plugins/tree/main) 分支。两个环境的市场、插件和授权分别管理。
 
 ## 安装测试版
 
@@ -59,4 +59,4 @@ claude mcp login plugin:cpsense-test-suite:cpsense-test-suite
 
 ---
 
-Test channel only. Pin the marketplace to `develop` and authorize each plugin separately in the test workspace. The production channel on `main` is not available yet.
+Test channel only. Pin the marketplace to `develop` and authorize each plugin separately in the test workspace. For production, see the `main` branch.
