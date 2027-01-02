@@ -1,27 +1,43 @@
-# CPSENSE Agent Plugins
+# CPSENSE 插件目录
 
-CPSENSE 的官方插件目录，面向 Codex 与 Claude Code 用户。你可以通过自然语言查看广告投放、网站流量和变现表现。
+版本 `2.1.0`。环境 `production`。包含 MCP 配置的客户端为 codex、claude-code。综合版、Google Ads、AdSense 和 Ad Manager 按后台权限支持提交提案。GA4 仅查询。
 
-**当前仅提供说明。** 正式服务验收后将在这里发布插件、版本记录和安装步骤。现在还不能将此仓库添加为插件市场。
+## 安装
 
-## 选择适合你的插件
+正式版请明确指定 `main` 分支。已安装测试市场时可单独添加正式市场。添加一次后可选装下列插件。
 
-| 计划提供的插件 | 适合用来做什么 | 可以这样问 |
-| --- | --- | --- |
-| CPSENSE 综合版 | 在一个连接里分析多个已授权平台 | 核对同一网站上周的广告花费和预估收入，标出无法对齐的数据。 |
-| Google Ads | 查看广告投放和转化 | 最近 7 个完整日，哪些系列的花费上升、转化却减少了？ |
-| Google Analytics 4 | 分析流量和用户行为 | 哪些国家或地区贡献了最多的新增会话？ |
-| Google AdSense | 比较网站和广告单元的变现 | 上周哪些网站的预估收入下降最多？ |
-| Google Ad Manager（AdX） | 查询广告网络中的互动报表 | 列出已保存的互动报表，说明哪些可以分析收入。 |
+- `cpsense-suite` · CPSENSE 综合版
+- `cpsense-google-ads` · Google Ads
+- `cpsense-adsense` · AdSense
+- `cpsense-ad-manager` · Ad Manager（AdX）
+- `cpsense-ga4` · Google Analytics 4
 
-跨平台分析优先选择综合版。只使用一个平台时可以选择专版。通常无需同时安装综合版和对应专版。
+跨平台分析可安装综合版。只用某些平台时可分别安装对应专版。通常无需同时安装综合版和专版。每个连接都需要本人授权。
 
-## 连接与权限
+## 双语介绍与提问 / Plugin guides and starter prompts
 
-插件将包含远程 MCP 配置和使用指南（Skills）。可用工具和数据取决于工作区分配及本人授权。登录和资源选择在浏览器中完成。安装插件本身不会授予广告审批或写入权限。
+- CPSENSE 综合版 · [Codex](./plugins/codex/cpsense-suite/README.md) · [Claude Code](./plugins/claude/cpsense-suite/README.md)
+- Google Ads · [Codex](./plugins/codex/cpsense-google-ads/README.md) · [Claude Code](./plugins/claude/cpsense-google-ads/README.md)
+- AdSense · [Codex](./plugins/codex/cpsense-adsense/README.md) · [Claude Code](./plugins/claude/cpsense-adsense/README.md)
+- Ad Manager（AdX） · [Codex](./plugins/codex/cpsense-ad-manager/README.md) · [Claude Code](./plugins/claude/cpsense-ad-manager/README.md)
+- Google Analytics 4 · [Codex](./plugins/codex/cpsense-ga4/README.md) · [Claude Code](./plugins/claude/cpsense-ga4/README.md)
 
-请勿在对话或 GitHub Issues 中粘贴密码、令牌、验证码、客户账号或含业务数据的截图。
+[帮助 / Help](https://ads-mcp.cpsense.com/#contact-title) · [隐私政策 / Privacy](https://ads-mcp.cpsense.com/privacy.html) · [服务条款 / Terms](https://ads-mcp.cpsense.com/terms.html)
 
----
+请保留命令中的分支后缀。以下以综合版为例，安装专版时请替换为上方的插件名。
 
-This repository is a preview of the CPSENSE plugin catalog for Codex and Claude Code. No plugins are available yet. Installation instructions and release notes will follow production validation.
+### Codex
+
+```sh
+codex plugin marketplace add Jerome-lara/cpsense-agent-plugins@main
+codex plugin add cpsense-suite@cpsense-marketplace
+```
+
+### Claude Code
+
+```sh
+claude plugin marketplace add Jerome-lara/cpsense-agent-plugins#main
+claude plugin install cpsense-suite@cpsense-marketplace
+```
+
+安装后从新会话选择所需 MCP，在浏览器确认工作区与资源授权。请登录[正式工作台](https://ads-mcp.cpsense.com/console/login)。安装不会自动授予批准权。每次完成一个产品的授权后再进行下一个。Codex 使用本机 49003 端口，Claude Code 使用 49004。移除插件后，如需撤销服务端授权，请在 CPSENSE「连接 Agent」撤销对应连接。

@@ -1,0 +1,68 @@
+{
+  "name": "cpsense-marketplace",
+  "plugins": [
+    {
+      "name": "cpsense-suite",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-suite"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-google-ads",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-google-ads"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-adsense",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-adsense"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-ad-manager",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-ad-manager"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    },
+    {
+      "name": "cpsense-ga4",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex/cpsense-ga4"
+      },
+      "category": "Productivity",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
+    }
+  ],
+  "interface": {
+    "displayName": "CPSENSE 插件目录"
+  }
+}

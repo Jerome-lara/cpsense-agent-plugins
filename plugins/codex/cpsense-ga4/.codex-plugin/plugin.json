@@ -1,0 +1,29 @@
+{
+  "name": "cpsense-ga4",
+  "version": "2.1.0",
+  "description": "查询已授权 GA4 媒体资源的会话、网页浏览和事件。按日期、地区或设备分析流量和事件趋势。GA4 仅查询。 Query sessions, views, and events from authorized GA4 properties. Compare traffic and event trends by date, region, or device. GA4 is read-only.",
+  "author": {
+    "name": "CPSENSE"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Google Analytics 4",
+    "shortDescription": "流量与事件 / GA4 analytics",
+    "developerName": "CPSENSE",
+    "category": "Productivity",
+    "longDescription": "查询已授权 GA4 媒体资源的会话、网页浏览和事件。按日期、地区或设备分析流量和事件趋势。GA4 仅查询。\n\nQuery sessions, views, and events from authorized GA4 properties. Compare traffic and event trends by date, region, or device. GA4 is read-only.",
+    "defaultPrompt": [
+      "按国家比较最近两个完整周的 GA4 会话，标注缺数。 / Compare GA4 sessions by country over two full weeks. Flag data gaps.",
+      "按设备类别列出 GA4 上周的会话、浏览量和会话占比。 / Show last week’s GA4 sessions and views by device, with each device’s share.",
+      "列出上周触发最多的 GA4 事件和每日趋势。 / List last week’s top GA4 events and daily trends."
+    ],
+    "websiteURL": "https://ads-mcp.cpsense.com/",
+    "supportURL": "https://ads-mcp.cpsense.com/#contact-title",
+    "privacyPolicyURL": "https://ads-mcp.cpsense.com/privacy.html",
+    "termsOfServiceURL": "https://ads-mcp.cpsense.com/terms.html",
+    "logo": "./assets/cpsense.svg",
+    "composerIcon": "./assets/cpsense.svg",
+    "brandColor": "#12634F"
+  },
+  "mcpServers": "./.mcp.json"
+}

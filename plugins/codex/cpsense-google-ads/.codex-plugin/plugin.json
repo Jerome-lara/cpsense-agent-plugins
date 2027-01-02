@@ -1,0 +1,29 @@
+{
+  "name": "cpsense-google-ads",
+  "version": "2.1.0",
+  "description": "核对投放账号、搜索词、预算、转化和图片表现。预览否词、预算或创意变更，生成待审草稿，并按原请求号复盘。提交和审批取决于工作区及账号授权，提交提案后默认由人工审批。 Review Google Ads accounts, search terms, budgets, conversions, and image performance. Preview negatives, budget, and creative changes, prepare drafts for review, and evaluate results by request ID. Workspace and account permissions govern proposals and approvals. Proposals go to human review by default.",
+  "author": {
+    "name": "CPSENSE"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Google Ads",
+    "shortDescription": "投放分析 / Google Ads analysis",
+    "developerName": "CPSENSE",
+    "category": "Productivity",
+    "longDescription": "核对投放账号、搜索词、预算、转化和图片表现。预览否词、预算或创意变更，生成待审草稿，并按原请求号复盘。提交和审批取决于工作区及账号授权，提交提案后默认由人工审批。\n\nReview Google Ads accounts, search terms, budgets, conversions, and image performance. Preview negatives, budget, and creative changes, prepare drafts for review, and evaluate results by request ID. Workspace and account permissions govern proposals and approvals. Proposals go to human review by default.",
+    "defaultPrompt": [
+      "查过去 7 个完整日的搜索词，只列否词候选。 / Review the last 7 full days of search terms for negative candidates.",
+      "基于上周投放，给预算建议与依据，不创建提案。 / Recommend budgets from last week’s performance. Keep it advisory.",
+      "用原请求号复盘变更前后的购买与 CPA。 / Use the original request ID to compare purchases and CPA."
+    ],
+    "websiteURL": "https://ads-mcp.cpsense.com/",
+    "supportURL": "https://ads-mcp.cpsense.com/#contact-title",
+    "privacyPolicyURL": "https://ads-mcp.cpsense.com/privacy.html",
+    "termsOfServiceURL": "https://ads-mcp.cpsense.com/terms.html",
+    "logo": "./assets/cpsense.svg",
+    "composerIcon": "./assets/cpsense.svg",
+    "brandColor": "#12634F"
+  },
+  "mcpServers": "./.mcp.json"
+}

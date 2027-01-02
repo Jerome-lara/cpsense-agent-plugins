@@ -1,0 +1,33 @@
+{
+  "name": "cpsense-marketplace",
+  "plugins": [
+    {
+      "name": "cpsense-suite",
+      "source": "./plugins/claude/cpsense-suite",
+      "description": "用同一个已授权工作区查看 Google Ads 投放、GA4 流量、AdSense 与 Ad Manager（AdX）变现。对照已绑定网站的花费与预估收入，分别展示平台口径、币种、时区和数据缺口。Google Ads 可按账号权限预览并提交提案。 Review Google Ads delivery, GA4 traffic, and AdSense and Ad Manager (AdX) monetization in one authorized workspace. Compare spend and estimated revenue for a linked site while preserving metric definitions, currency, time zone, and data gaps. Preview and propose Google Ads changes where your account permissions allow."
+    },
+    {
+      "name": "cpsense-google-ads",
+      "source": "./plugins/claude/cpsense-google-ads",
+      "description": "核对投放账号、搜索词、预算、转化和图片表现。预览否词、预算或创意变更，生成待审草稿，并按原请求号复盘。提交和审批取决于工作区及账号授权，提交提案后默认由人工审批。 Review Google Ads accounts, search terms, budgets, conversions, and image performance. Preview negatives, budget, and creative changes, prepare drafts for review, and evaluate results by request ID. Workspace and account permissions govern proposals and approvals. Proposals go to human review by default."
+    },
+    {
+      "name": "cpsense-adsense",
+      "source": "./plugins/claude/cpsense-adsense",
+      "description": "查询已授权发布商的网站、广告单元、展示和预估收入。比较已有自定义渠道时保留币种和数据缺口，并标注可能重叠的收入。支持在有提案权的资源上预览渠道变更，由工作台人工审批。 Review sites, ad units, impressions, and estimated revenue for authorized publishers. Compare existing custom channels with currency, data gaps, and overlap visible. Where permitted, preview channel changes for human review in the workspace."
+    },
+    {
+      "name": "cpsense-ad-manager",
+      "source": "./plugins/claude/cpsense-ad-manager",
+      "description": "在已授权网络中查找、运行和续读互动报表。可按日期查看 AdX 收入和展示，匹配不到已有报表时允许自动创建隐藏报表。可提案资源的报表管理由工作台人工审批。 Find, run, and continue interactive reports in authorized Ad Manager networks. Query AdX revenue and impressions by date, with automatic creation of a hidden report when no match exists. Report management proposals require workspace review."
+    },
+    {
+      "name": "cpsense-ga4",
+      "source": "./plugins/claude/cpsense-ga4",
+      "description": "查询已授权 GA4 媒体资源的会话、网页浏览和事件。按日期、地区或设备分析流量和事件趋势。GA4 仅查询。 Query sessions, views, and events from authorized GA4 properties. Compare traffic and event trends by date, region, or device. GA4 is read-only."
+    }
+  ],
+  "owner": {
+    "name": "CPSENSE"
+  }
+}
