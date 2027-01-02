@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "cpsense-ga4": {
+      "type": "http",
+      "url": "https://ads-mcp.cpsense.com/mcp/analytics",
+      "oauth": {
+        "clientId": "https://chatgpt.com/oauth/codex/client.json",
+        "callbackPort": 49003,
+        "callbackUrl": "http://127.0.0.1:49003/callback"
+      },
+      "scopes": [
+        "cpsense:analytics:read"
+      ]
+    }
+  }
+}

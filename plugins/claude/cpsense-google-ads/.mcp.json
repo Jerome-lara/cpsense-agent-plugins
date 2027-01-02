@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cpsense-google-ads": {
+      "type": "http",
+      "url": "https://ads-mcp.cpsense.com/mcp/google-ads",
+      "oauth": {
+        "clientId": "https://claude.ai/oauth/claude-code-client-metadata",
+        "callbackPort": 49004,
+        "scopes": "cpsense:google-ads:read cpsense:google-ads:propose"
+      }
+    }
+  }
+}

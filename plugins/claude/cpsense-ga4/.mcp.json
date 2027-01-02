@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cpsense-ga4": {
+      "type": "http",
+      "url": "https://ads-mcp.cpsense.com/mcp/analytics",
+      "oauth": {
+        "clientId": "https://claude.ai/oauth/claude-code-client-metadata",
+        "callbackPort": 49004,
+        "scopes": "cpsense:analytics:read"
+      }
+    }
+  }
+}

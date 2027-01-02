@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cpsense-ad-manager": {
+      "type": "http",
+      "url": "https://ads-mcp.cpsense.com/mcp/admanager",
+      "oauth": {
+        "clientId": "https://claude.ai/oauth/claude-code-client-metadata",
+        "callbackPort": 49004,
+        "scopes": "cpsense:admanager:read cpsense:admanager:propose"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cpsense-google-ads",
+  "version": "2.1.0",
+  "description": "核对投放账号、搜索词、预算、转化和图片表现。预览否词、预算或创意变更，生成待审草稿，并按原请求号复盘。提交和审批取决于工作区及账号授权，提交提案后默认由人工审批。 Review Google Ads accounts, search terms, budgets, conversions, and image performance. Preview negatives, budget, and creative changes, prepare drafts for review, and evaluate results by request ID. Workspace and account permissions govern proposals and approvals. Proposals go to human review by default.",
+  "author": {
+    "name": "CPSENSE"
+  },
+  "homepage": "https://ads-mcp.cpsense.com/",
+  "icon": "./assets/cpsense.svg",
+  "documentationUrl": "https://ads-mcp.cpsense.com/#faq-title",
+  "supportUrl": "https://ads-mcp.cpsense.com/#contact-title",
+  "privacyPolicyUrl": "https://ads-mcp.cpsense.com/privacy.html",
+  "termsOfServiceUrl": "https://ads-mcp.cpsense.com/terms.html"
+}

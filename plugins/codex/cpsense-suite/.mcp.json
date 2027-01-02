@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "cpsense-suite": {
+      "type": "http",
+      "url": "https://ads-mcp.cpsense.com/mcp",
+      "oauth": {
+        "clientId": "https://chatgpt.com/oauth/codex/client.json",
+        "callbackPort": 49003,
+        "callbackUrl": "http://127.0.0.1:49003/callback"
+      },
+      "scopes": [
+        "cpsense:cpsense:read",
+        "cpsense:cpsense:propose"
+      ]
+    }
+  }
+}

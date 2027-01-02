@@ -1,0 +1,14 @@
+{
+  "name": "cpsense-ga4",
+  "version": "2.1.0",
+  "description": "查询已授权 GA4 媒体资源的会话、网页浏览和事件。按日期、地区或设备分析流量和事件趋势。GA4 仅查询。 Query sessions, views, and events from authorized GA4 properties. Compare traffic and event trends by date, region, or device. GA4 is read-only.",
+  "author": {
+    "name": "CPSENSE"
+  },
+  "homepage": "https://ads-mcp.cpsense.com/",
+  "icon": "./assets/cpsense.svg",
+  "documentationUrl": "https://ads-mcp.cpsense.com/#faq-title",
+  "supportUrl": "https://ads-mcp.cpsense.com/#contact-title",
+  "privacyPolicyUrl": "https://ads-mcp.cpsense.com/privacy.html",
+  "termsOfServiceUrl": "https://ads-mcp.cpsense.com/terms.html"
+}
